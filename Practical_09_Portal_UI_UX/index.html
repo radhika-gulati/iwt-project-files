@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chitkara Student Portal - UI/UX</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f8f9fa; }
+    nav { background-color: darkred; padding: 12px 20px; }
+    nav a { color: white; text-decoration: none; margin-right: 20px; font-weight: bold; }
+    .container { padding: 20px; }
+    .card { background-color: white; border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; }
+    .btn { background-color: darkred; color: white; padding: 8px 15px; border: none; cursor: pointer; }
+    .msg { background-color: #d4edda; color: #155724; padding: 10px; border: 1px solid #c3e6cb; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#profile">Profile</a>
+    <a href="#courses">Courses</a>
+    <a href="#help">Help Form</a>
+  </nav>
+
+  <div class="container">
+    <section id="profile" class="card">
+      <h2>Student Dashboard</h2>
+      <p><b>Name:</b> Radhika Gulati | <b>Roll No:</b> 2610990882 | <b>Group:</b> G13</p>
+    </section>
+
+    <section id="help" class="card">
+      <h3>Student Helpdesk Form</h3>
+      <form onsubmit="alert('Feedback sent successfully!'); return false;">
+        <label>Subject:</label><br>
+        <input type="text" required placeholder="Enter query subject" style="width:300px; padding:6px;"><br><br>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="msg">Status: Portal is active. All IWT assignments are up to date.</div>
+    </section>
+  </div>
+</body>
+</html>

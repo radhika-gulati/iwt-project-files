@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Student Webpage</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; color: #111; background-color: #fff; }
+    header { background-color: #003366; color: white; padding: 15px; }
+    nav a { color: #ffdd57; margin-right: 15px; font-weight: bold; }
+    a:focus, input:focus, button:focus { outline: 3px solid orange; }
+    .card { border: 2px solid #003366; padding: 15px; margin-top: 15px; }
+    button { background-color: #003366; color: white; padding: 8px 14px; border: none; }
+  </style>
+</head>
+<body>
+  <a href="#main-area">Skip to Main Content</a>
+
+  <header>
+    <h1>Accessible College Portal</h1>
+    <nav aria-label="Main Menu">
+      <a href="#info">Accessibility Info</a>
+      <a href="#form-section">Contact Form</a>
+    </nav>
+  </header>
+
+  <main id="main-area">
+    <section id="info" class="card">
+      <h2>Accessibility Features</h2>
+      <p>This page uses semantic tags, clear labels, keyboard focus outline, and image alt text.</p>
+      <img src="../Practical_05_College_Event_Media/assets/event-banner.png"
+           alt="Chitkara TechFest 2026 Banner by Department of CSE" width="450">
+    </section>
+
+    <section id="form-section" class="card">
+      <h2>Accessible Student Form</h2>
+      <form>
+        <label for="rollInput">University Roll Number:</label><br>
+        <input type="text" id="rollInput" value="2610990882" required><br><br>
+
+        <label for="emailInput">Email Address:</label><br>
+        <input type="email" id="emailInput" value="radhika.2610990882@chitkara.edu.in" required><br><br>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

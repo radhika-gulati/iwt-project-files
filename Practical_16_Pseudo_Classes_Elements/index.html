@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-Classes and Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    h2::before { content: "* "; color: orange; }
+    h2::after { content: " *"; color: orange; }
+
+    .btn {
+      background-color: lightblue;
+      padding: 10px 20px;
+      border: 1px solid blue;
+      cursor: pointer;
+    }
+    .btn:hover { background-color: blue; color: white; }
+    .btn:active { background-color: yellow; color: black; }
+    .btn::after { content: " ->"; }
+
+    li::before { content: ">> "; color: green; font-weight: bold; }
+    li:hover { background-color: lightyellow; }
+  </style>
+</head>
+<body>
+  <h2>Pseudo-Classes &amp; Pseudo-Elements</h2>
+  <p>Hover or click the button below:</p>
+  <button class="btn">Click Here</button>
+
+  <ul>
+    <li>::before adds symbols before list items</li>
+    <li>::after adds an arrow after button text</li>
+    <li>:hover changes color when mouse moves over element</li>
+  </ul>
+</body>
+</html>

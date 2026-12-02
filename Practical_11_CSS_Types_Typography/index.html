@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inline, Internal and External CSS</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal CSS -->
+  <style>
+    .internal-box {
+      background-color: lightyellow;
+      border: 2px solid orange;
+      padding: 15px;
+      width: 80%;
+      margin: 15px auto;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="ext-heading">CSS Types &amp; Typography</h1>
+
+  <p class="ext-para">
+    This paragraph uses <b>External CSS</b> (styles.css) with rem, em, and color properties.
+  </p>
+
+  <div class="internal-box">
+    This box uses <b>Internal CSS</b> (&lt;style&gt;) with px and % units.
+  </div>
+
+  <p style="color: white; background-color: darkred; padding: 12px; font-weight: bold;">
+    This paragraph uses Inline CSS (style attribute). - Radhika Gulati (2610990882)
+  </p>
+</body>
+</html>

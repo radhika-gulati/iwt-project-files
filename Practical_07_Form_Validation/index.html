@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Form Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background-color: #eef5ff; }
+    form { background-color: white; padding: 20px; width: 460px; border: 2px solid navy; }
+    input { padding: 5px; width: 95%; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h2>Validated Student Registration Form</h2>
+  <form action="#" method="post">
+    <label for="name">Name (Required, Min 3 chars, Letters only):</label><br>
+    <input type="text" id="name" value="Radhika Gulati" required minlength="3" maxlength="40" pattern="[A-Za-z ]+"><br><br>
+
+    <label for="roll">Roll No (Required, 10 digits):</label><br>
+    <input type="text" id="roll" value="2610990882" required pattern="[0-9]{10}" maxlength="10"><br><br>
+
+    <label for="email">Email (Required, Email type):</label><br>
+    <input type="email" id="email" value="radhika.2610990882@chitkara.edu.in" required><br><br>
+
+    <label for="age">Age (Min 17, Max 25):</label><br>
+    <input type="number" id="age" value="18" required min="17" max="25"><br><br>
+
+    <label for="pass">Password (Min 6 chars):</label><br>
+    <input type="password" id="pass" required minlength="6" maxlength="16" placeholder="Min 6 characters"><br><br>
+
+    <button type="submit">Submit Form</button>
+  </form>
+</body>
+</html>

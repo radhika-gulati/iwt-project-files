@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; font-size: 1rem; }
+    .header { background-color: navy; color: white; padding: 3vw; text-align: center; min-height: 12vh; }
+    .news-container { display: flex; gap: 15px; padding: 20px; width: 90%; margin: auto; }
+    .news-box { flex: 1; background-color: #f1f5f9; border: 1px solid #999; padding: 15px; }
+
+    /* Tablet Screen */
+    @media (max-width: 768px) {
+      .news-container { flex-direction: column; }
+    }
+    /* Mobile Screen */
+    @media (max-width: 480px) {
+      .header h1 { font-size: 1.4rem; }
+      .news-box { padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Chitkara Campus News Portal</h1>
+    <p>Responsive webpage using vw, vh, rem, % and Media Queries</p>
+  </div>
+  <div class="news-container">
+    <div class="news-box">
+      <h3>TechFest 2026</h3>
+      <p>CSE 1st Year students participated in the annual coding hackathon.</p>
+    </div>
+    <div class="news-box">
+      <h3>IWT Lab Exam</h3>
+      <p>Practical file submission for 26CSE0106 starts next week.</p>
+    </div>
+    <div class="news-box">
+      <h3>Sports Meet</h3>
+      <p>Registrations open for basketball and athletics events.</p>
+    </div>
+  </div>
+</body>
+</html>

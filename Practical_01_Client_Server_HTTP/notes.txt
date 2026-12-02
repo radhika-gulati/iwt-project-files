@@ -1,0 +1,18 @@
+Definition: Client-Server Architecture is a network model where two entities, the Client and the Server, communicate over HTTP to exchange web pages and data.
+
+Client: The user's web browser (Chrome, Edge, Firefox) that sends a request for a webpage.
+Server: A powerful computer that stores website HTML, CSS, and media files, processes requests, and sends back an HTTP response.
+
+Process:
+1. Client initiates request when user types a URL or clicks a link.
+2. DNS converts domain name (e.g., www.chitkara.edu.in) into the server IP address.
+3. Browser sends an HTTP Request (GET /index.html) over TCP/IP.
+4. Server receives and processes the request.
+5. Server sends back an HTTP Response (Status Code 200 OK + HTML file).
+6. Browser displays the webpage on the screen.
+
+Steps to Observe HTTP Requests and Responses in Browser Developer Tools:
+1. Open any webpage in Chrome or Edge, right-click and choose Inspect (or press F12).
+2. Click on the Network tab and reload the page (Ctrl + R).
+3. Click any file (such as index.html) to view Headers (Request Method: GET, Status Code: 200 OK).
+4. Check the Response and Preview tabs to inspect the HTML content returned by the server.

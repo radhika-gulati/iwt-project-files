@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background-color: #f2f2f2; }
+    form { background-color: white; padding: 20px; width: 450px; border: 1px solid #999; }
+  </style>
+</head>
+<body>
+  <h2>Chitkara Student Registration Portal</h2>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+      <label for="sname">Full Name:</label><br>
+      <input type="text" id="sname" name="sname" value="Radhika Gulati"><br><br>
+
+      <label for="roll">Roll Number:</label><br>
+      <input type="text" id="roll" name="roll" value="2610990882"><br><br>
+
+      <label for="pwd">Password:</label><br>
+      <input type="password" id="pwd" name="pwd" placeholder="Enter password"><br><br>
+
+      Gender:<br>
+      <input type="radio" name="gender" value="Female" checked> Female
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Other"> Other<br><br>
+
+      Subjects Interested:<br>
+      <input type="checkbox" name="sub" value="HTML" checked> HTML5
+      <input type="checkbox" name="sub" value="CSS" checked> CSS3
+      <input type="checkbox" name="sub" value="Bootstrap"> Bootstrap<br><br>
+
+      <label for="grp">Select Group:</label><br>
+      <select id="grp" name="grp">
+        <option value="G11">Group G11</option>
+        <option value="G12">Group G12</option>
+        <option value="G13" selected>Group G13</option>
+      </select><br><br>
+
+      <label for="addr">Address:</label><br>
+      <textarea id="addr" name="addr" rows="3" cols="35" placeholder="Enter address..."></textarea><br><br>
+
+      <input type="submit" value="Register">
+      <input type="reset" value="Reset">
+    </fieldset>
+  </form>
+</body>
+</html>

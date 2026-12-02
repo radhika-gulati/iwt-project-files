@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors &amp; Specificity</title>
+  <style>
+    /* Inheritance from body */
+    body { font-family: Arial, sans-serif; color: #222; margin: 20px; }
+
+    /* 1. Element selector */
+    p { color: navy; }
+
+    /* 2. Class selector */
+    .box { background-color: lightgray; padding: 12px; margin-bottom: 10px; }
+
+    /* 3. ID selector (higher specificity than class) */
+    #special { background-color: yellow; border: 2px solid black; }
+
+    /* 4. Attribute selector */
+    a[target="_blank"] { color: darkred; font-weight: bold; }
+
+    /* 5. Combined selector (descendant) */
+    .box p { font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>Student Profile: Radhika Gulati (2610990882)</h1>
+
+  <div class="box">
+    <p>This div uses a Class Selector (.box) and combined selector (.box p).</p>
+  </div>
+
+  <div class="box" id="special">
+    This div has both class and ID, so ID Selector (#special) wins!
+  </div>
+
+  <p style="color: green; font-weight: bold;">
+    Inline style has the highest specificity (Inline &gt; ID &gt; Class &gt; Element).
+  </p>
+
+  <p>Attribute selector link: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a></p>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimized College Event Webpage</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f4; }
+    header { background-color: #222; color: white; text-align: center; padding: 15px; }
+    .grid { display: flex; gap: 15px; padding: 20px; flex-wrap: wrap; }
+    .card { flex: 1 1 250px; background: white; padding: 15px; border: 1px solid #ccc; }
+    img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Optimized College Event Page</h1>
+    <p>Tested across Chrome &amp; Edge (Mobile + Desktop)</p>
+  </header>
+  <div class="grid">
+    <div class="card">
+      <h3>Lazy-Loaded Event Banner</h3>
+      <img src="assets/event-banner.png" alt="TechFest Banner" width="900" height="340" loading="lazy">
+      <p>Uses <b>loading="lazy"</b> and width/height attributes for fast loading.</p>
+    </div>
+    <div class="card">
+      <h3>Stage Poster</h3>
+      <img src="assets/campus-stage.png" alt="Campus Stage" width="900" height="340" loading="lazy">
+      <p>Compressed CSS &amp; responsive flexbox layout.</p>
+    </div>
+  </div>
+</body>
+</html>

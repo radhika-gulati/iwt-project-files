@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Card Layout - Box Model</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+    .container { display: flex; gap: 20px; }
+    .card {
+      width: 240px;
+      height: 170px;
+      padding: 20px;
+      margin: 10px;
+      border: 4px solid darkblue;
+      background-color: lightyellow;
+      box-sizing: border-box;
+    }
+    .content-box {
+      box-sizing: content-box;
+      border-color: darkred;
+      background-color: #ffe6e6;
+    }
+  </style>
+</head>
+<body>
+  <h2>Product &amp; Service Cards (CSS Box Model)</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Web Hosting</h3>
+      <p>Price: Rs. 499</p>
+      <p>Uses <b>box-sizing: border-box</b>.</p>
+    </div>
+
+    <div class="card content-box">
+      <h3>Cloud Storage</h3>
+      <p>Price: Rs. 799</p>
+      <p>Uses <b>box-sizing: content-box</b>.</p>
+    </div>
+  </div>
+</body>
+</html>
